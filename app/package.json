@@ -4,7 +4,7 @@
   "version": "1.0.3",
   "description": "Offline Persian speech-to-text for Windows, powered by Telegram's TinyASR engine",
   "author": "Jooyan",
-  "homepage": "https://github.com/JooyanDevs/goftarnevis",
+  "homepage": "https://github.com/sahandse/goftnevis",
   "main": "main.cjs",
   "private": true,
   "license": "GPL-3.0-or-later",

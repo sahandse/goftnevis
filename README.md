@@ -31,7 +31,7 @@
 
 ## نصب
 
-فایل `GoftarNevis-Setup-<version>.exe` را از [انتشارهای گیت‌هاب](https://github.com/JooyanDevs/goftarnevis/releases) بگیر و اجرا کن. نصب برای کاربر عادی است (بدون نیاز به دسترسی ادمین) و در `%LOCALAPPDATA%\Programs\GoftarNevis` می‌نشیند.
+فایل `GoftarNevis-Setup-<version>.exe` را از [انتشارهای گیت‌هاب](https://github.com/sahandse/goftnevis/releases) بگیر و اجرا کن. نصب برای کاربر عادی است (بدون نیاز به دسترسی ادمین) و در `%LOCALAPPDATA%\Programs\GoftarNevis` می‌نشیند.
 
 ## استفاده
 

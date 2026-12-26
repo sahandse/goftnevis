@@ -6,7 +6,7 @@ const crypto = require('crypto');
 const { spawn } = require('child_process');
 const { net } = require('electron');
 
-const DEFAULT_REPO = 'JooyanDevs/goftarnevis';
+const DEFAULT_REPO = 'sahandse/goftnevis';
 
 function parseVersion(v) {
   return String(v || '').trim().replace(/^v/i, '').split('-')[0].split('.').map((n) => parseInt(n, 10) || 0);

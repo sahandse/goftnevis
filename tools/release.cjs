@@ -33,12 +33,12 @@ if (remotes.length) {
 }
 
 // 2) GitHub release with installer + manifest (this is what the auto-updater reads)
-const view = spawnSync('gh', ['release', 'view', tag, '--repo', 'JooyanDevs/goftarnevis'], { cwd: ROOT, encoding: 'utf8' });
+const view = spawnSync('gh', ['release', 'view', tag, '--repo', 'sahandse/goftnevis'], { cwd: ROOT, encoding: 'utf8' });
 if (view.status === 0) {
-  run('gh', ['release', 'upload', tag, installer, manifest, '--repo', 'JooyanDevs/goftarnevis', '--clobber']);
+  run('gh', ['release', 'upload', tag, installer, manifest, '--repo', 'sahandse/goftnevis', '--clobber']);
 } else {
   const notesFile = path.join(ROOT, 'dist', 'release-notes.md');
   fs.writeFileSync(notesFile, notes, 'utf8');
-  run('gh', ['release', 'create', tag, installer, manifest, '--repo', 'JooyanDevs/goftarnevis', '--title', `گفتارنویس ${version}`, '--notes-file', notesFile, '--latest']);
+  run('gh', ['release', 'create', tag, installer, manifest, '--repo', 'sahandse/goftnevis', '--title', `گفتارنویس ${version}`, '--notes-file', notesFile, '--latest']);
 }
 console.log(GREEN + `released ${tag}` + RESET);

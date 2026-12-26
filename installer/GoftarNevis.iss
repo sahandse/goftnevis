@@ -6,7 +6,7 @@
 #define MyAppName "گفتارنویس"
 #define MyAppExeName "GoftarNevis.exe"
 #define MyAppPublisher "Jooyan"
-#define MyAppURL "https://github.com/JooyanDevs/goftarnevis"
+#define MyAppURL "https://github.com/sahandse/goftnevis"
 
 [Setup]
 AppId={{B7E4F1C2-3A6D-4F0B-9C5E-7D2A1B8C9E30}

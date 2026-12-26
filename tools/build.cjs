@@ -12,7 +12,7 @@ const DIST = path.join(ROOT, 'dist');
 const pkg = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'package.json'), 'utf8'));
 const version = pkg.version;
 const skipInstaller = process.argv.includes('--skip-installer');
-const REPO = 'JooyanDevs/goftarnevis';
+const REPO = 'sahandse/goftnevis';
 
 function run(cmd, args, opts = {}) {
   console.log(`\n> ${cmd} ${args.join(' ')}`);
